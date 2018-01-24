@@ -1,25 +1,25 @@
 Welcome to the P500X wiki!
 General
- * App 
+  - App 
     1. NavBar
     2. Main Page
     3. Footer
 Session Form 
- * SessionFormContainer
+  - SessionFormContainer
     1. Session Form
 Post Pictures
- * Banner
- * Pictures 
- * Post Form (Seems kinda harder)
+  - Banner
+  - Pictures 
+  - Post Form (Seems kinda harder)
  
 Follows (honestly not as dope of a feature as I was expecting)
- * List
+  - List
 Home Feed
- * Pictures (maybe based on popular/follows) 
+  - Pictures (maybe based on popular/follows) 
 Profile Page
- * Nav Bar 
- * Banner
- * Personal Data
+  - Nav Bar 
+  - Banner
+  - Personal Data
 Bonus: Tags
 Bonus: Discover
 Bonus: Notifications
