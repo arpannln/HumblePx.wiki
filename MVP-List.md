@@ -1,27 +1,26 @@
 Welcome to the P500X wiki!
 
+1. New account creation, login, and guest/demo login
+  -Sign In 
+  -Sign Up
+2. Site hosting
+  -Heroku/OwnDomain
+3. Documentation
+  -README
+4. Post Pictures 
+  -Upload Photos
+  -like and view collection of photos
+5. Follows
+  -Follow others
+  -see followed users 
+  -see followers
+BONUS 
+6. Tags (tentative)
+   -Tag other users 
+   -show tags
+7. Discover 
+   -display photos based on likes
+8. Search 
+   -display photos based on tags 
+9. Notifications
 
-General
-  - App 
-    1. NavBar
-    2. Main Page
-    3. Footer
-Session Form 
-  - SessionFormContainer
-    1. Session Form
-Post Pictures
-  - Banner
-  - Pictures 
-  - Post Form (Seems kinda harder)
- 
-Follows (honestly not as dope of a feature as I was expecting)
-  - List
-Home Feed
-  - Pictures (maybe based on popular/follows) 
-Profile Page
-  - Nav Bar 
-  - Banner
-  - Personal Data
-Bonus: Tags
-Bonus: Discover
-Bonus: Notifications
