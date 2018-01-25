@@ -9,14 +9,14 @@ Frontend Routes
 1. /photos/:photoId/edit - update a photo
 API Endpoints
 users
-GET /api/users - returns the user information for the User Search feature
-POST /api/users - sign up
+1. GET /api/users - returns the user information for the User Search feature 
+2. POST /api/users - sign up
 chirps
-GET /api/photos - returns relevant photos (filtered by data/params)
-GET /api/photos/:id - returns photo
+1. GET /api/photos - returns relevant photos (filtered by data/params)
+2. GET /api/photos/:id - returns photo
 POST /api/photos - creates a photo
-PATCH /api/photos/:id - edit a photo
-DELETE /api/photos/:id - remove a photo
+1. PATCH /api/photos/:id - edit a photo
+2. DELETE /api/photos/:id - remove a photo
 follows
-POST /api/follows - follow a user
-DELETE /api/follows - unfollow a user
+1. POST /api/follows - follow a user
+2. DELETE /api/follows - unfollow a user
