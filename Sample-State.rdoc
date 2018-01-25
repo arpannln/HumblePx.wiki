@@ -3,45 +3,42 @@
     users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
-      },
-      2: {
+        username: "Arps",
+        name: "Arpan NLN",
+        photoIds: [1, 2],
+        likedPhotoIds: [3, 4],
+        followerIds: [5, 6], 
+        followeeIds: [7, 8],
+        },
+     2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
-      },
-      3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+        username: "Boberoo",
+        name: "Bob Lob",
+        photoIds: [9, 10],
+        likedPhotoIds: [11, 12],
+        followerIds: [13, 14], 
+        followeeIds: [15, 16],
+        },
+     },
+   photos: {
+     1: {
+          id: 1,
+          poster_id: 2,
+          likes: 3,
+          url: '/blah.png',
+          title: 'sick picture',
+          description: 'something',
+          currentUserLikes: true,
       }
-    },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      2: {
+          id: 2,
+          poster_id: 1,
+          likes: 5,
+          url: '/blah2.png',
+          title: 'sicker picture',
+          description: 'something doubled',
+          currentUserLikes: false,
       }
-      23: {
-        id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
-    }
-  },
   ui: {
     loading: true/false
   },
