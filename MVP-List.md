@@ -1,8 +1,8 @@
-Welcome to the P500X wiki!
+Welcome to the P500X wiki!1. 
 
 1. New account creation, login, and guest/demo login
-  -Sign In 
-  -Sign Up
+  1. -Sign In 
+  2. -Sign Up
 2. Site hosting
   -Heroku/OwnDomain
 3. Documentation
