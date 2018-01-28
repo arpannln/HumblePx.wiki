@@ -1,0 +1,35 @@
+* Root 
+  * App
+    * Nav Bar
+    * Main Content
+    * Header
+
+* NavBar
+  * NavBarContainer
+    * State: session
+  * UserImg
+    * State: session
+
+* Session 
+  * SessionFormContainer
+    * SessionForm
+    * Route: /#/signin and /#/signup 
+    * State: errors.session
+
+* User
+  * UserProfile
+    * Route: /#
+    * State: users[:id], photos 
+    * Components: 
+      * PhotoShowContainer, PhotoShow
+
+* Photo Show
+  * PhotoContainer + PhotoShow
+    * Route /#/photos/:photoId
+    * State photos[:id], users[:id]
+
+* Photo Upload 
+  * PhotoFormContainer + PhotoForm 
+    * Route /#/photos/new
+    * State photos, errors.photo_form
+  
