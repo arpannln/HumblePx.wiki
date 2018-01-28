@@ -11,7 +11,7 @@ API Endpoints
 users
 1. GET /api/users - returns the user information for the User Search feature 
 2. POST /api/users - sign up
-chirps
+photos
 1. GET /api/photos - returns relevant photos (filtered by data/params)
 2. GET /api/photos/:id - returns photo
 POST /api/photos - creates a photo
