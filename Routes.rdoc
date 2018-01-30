@@ -18,5 +18,5 @@ POST /api/photos - creates a photo
 1. PATCH /api/photos/:id - edit a photo
 2. DELETE /api/photos/:id - remove a photo
 follows
-1. POST /api/follows - follow a user
+1. POST /api/follows/:follower_id - follow a user
 2. DELETE /api/follows - unfollow a user
