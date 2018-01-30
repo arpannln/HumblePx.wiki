@@ -19,9 +19,9 @@
 * User
   * UserProfile
     * Route: /#
-    * State: users[:id], photos 
+    * State: users[:id], photos
     * Components: 
-      * PhotoShowContainer, PhotoShow
+      * PhotoShowContainer, PhotoShow, Follows
 
 * Photo Show
   * PhotoContainer + PhotoShow
