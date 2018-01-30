@@ -1,19 +1,24 @@
 Welcome to the P500X wiki! 
 
-1. New account creation, login, and guest/demo login
+New account creation, login, and guest/demo login
   -Sign In 
   -Sign Up
-2. Site hosting
+Site hosting
   -Heroku/OwnDomain
-3. Documentation
+Documentation
   -README
-4. Post Pictures 
+Post Pictures 
   -Upload Photos
   -like and view collection of photos
-5. Follows
+Follows
   -Follow others
   -see followed users 
   -see followers
+Home Feed
+  -display random photos
+Profile Page 
+  -liked photos
+  -follows
 BONUS 
 6. Tags (tentative)
    -Tag other users 
