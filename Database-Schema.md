@@ -4,10 +4,10 @@
 | -------------   | ------------- | ------------ |
 | id            | integer  | not null
 | username      | string  | not null, unique
-| img_url       | string  | not null
+| img_url       | string  | 
 | password_digest | string  | not null
 | session_token  | string  | not null unique
-| cover_url  | string  | not null
+| cover_url  | string  | 
 
 Associations: 
     
