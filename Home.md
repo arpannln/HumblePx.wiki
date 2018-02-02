@@ -1,5 +1,6 @@
 Welcome to the P500X wiki!
 
+[Check out the website!](https://humblepx.herokuapp.com)
 [Component Hierarchy](https://github.com/arpannln/P500X/wiki/Component-Hierarchy)
 
 [Database Schema](https://github.com/arpannln/P500X/wiki/Database-Schema)
