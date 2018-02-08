@@ -10,10 +10,10 @@ Documentation
 Post Pictures 
   -Upload Photos
   -like and view collection of photos
-Follows
-  -Follow others
-  -see followed users 
-  -see followers
+Likes
+  -Like pictures
+  -see liked photos
+  -unlike photos
 Home Feed
   -display random photos
 Profile Page 
